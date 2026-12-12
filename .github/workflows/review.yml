@@ -34,7 +34,7 @@ on:
         description: "Run on x86_64-darwin"
         required: true
         type: choice
-        default: yes_sandbox_relaxed
+        default: no
         options:
           - "no"
           - yes_sandbox_false
@@ -78,7 +78,7 @@ on:
         description: "Build tests of affected packages"
         required: true
         type: boolean
-        default: false
+        default: true
       extra-args:
         description: "nixpkgs-review extra args"
         required: false
@@ -106,7 +106,7 @@ on:
         description: "What to do on review success"
         required: true
         type: choice
-        default: nothing
+        default: mark_as_ready
         options:
           - nothing
           - mark_as_ready
